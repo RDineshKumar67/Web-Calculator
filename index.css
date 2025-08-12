@@ -1,0 +1,101 @@
+
+     body {
+    background: linear-gradient(to right, #f9d423, #ff4e50);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: bgShift 8s infinite alternate ease-in-out;
+}
+
+.calculator {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: float 3s infinite ease-in-out;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    text-align: right;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+button {
+    padding: 15px;
+    font-size: 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.num {
+    background-color: #f1f1f1;
+}
+
+.op {
+    background-color: #ff9800;
+    color: white;
+}
+
+.op:hover {
+    background-color: #e68900;
+}
+
+.eq {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.eq:hover {
+    background-color: #45a049;
+}
+
+.clr {
+    background-color: #f44336;
+    color: white;
+}
+
+.clr:hover {
+    background-color: #d32f2f;
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* Background gradient animation */
+@keyframes bgShift {
+    0% { background: linear-gradient(to right, #f9d423, #ff4e50); }
+    10% { background: linear-gradient(to right, #b9a9b3, #00f2fe); }
+    20% { background: linear-gradient(to right, #2e2e2d, #f80626); }
+    30% { background: linear-gradient(to right, #5efe4f, #19122b); }
+    40% { background: linear-gradient(to right, #a540f8, #ff4e50); }
+    50% { background: linear-gradient(to right, #4facfe, #00f2fe); }
+    60% { background: linear-gradient(to right, #ee194e, #ff4e50); }
+    70% { background: linear-gradient(to right, #912d3e, #444a4b); }
+    80% { background: linear-gradient(to right, #443daa, #b13d3f); }
+    90% { background: linear-gradient(to right, #e6c63c, #57542e); }
+    100% { background: linear-gradient(to right, #4facfe, #f76505); }
+}

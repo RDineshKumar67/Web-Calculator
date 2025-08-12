@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <input type="text" id="res"readonly>
+    <table>
+        <tr>
+            <td><button onclick="append(7)">7</button></td>
+        <td><button onclick="append(8)">8</button></td>
+      <td><button onclick="append(9)">9</button></td>
+       <td><button onclick="operate('+')">+</button></td>
+</tr>
+<tr>
+            <td><button onclick="append(4)">4</button></td>
+        <td><button onclick="append(5)">5</button></td>
+      <td><button onclick="append(6)">6</button></td>
+       <td><button onclick="operate('-')">-</button></td>
+</tr>
+<tr>
+            <td><button onclick="append(1)">1</button></td>
+        <td><button onclick="append(2)">2</button></td>
+      <td><button onclick="append(3)">3</button></td>
+       <td><button onclick="operate('*')">*</button></td>
+</tr>
+<tr>
+            <td><button onclick="append(0)">0</button></td>
+        <td><button onclick="clearresult()">c</button></td>
+      <td><button onclick="calculate()">=</button></td>
+       <td><button onclick="operate('/')">/</button></td>
+</tr>
+    </table>
+    
+        <audio id="btnSound" src="WhatsApp Audio 2025-08-12 at 10.36.34_01fe0af7.mp3" preload="auto"></audio>
+    <script src="index.js"></script>
+
+</body>
+
+</html>
