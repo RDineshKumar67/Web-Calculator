@@ -19,7 +19,7 @@
 }
 
 input {
-    width: 100%;
+    width: 60%;
     padding: 10px;
     font-size: 18px;
     text-align: right;
@@ -99,3 +99,4 @@ button:active {
     90% { background: linear-gradient(to right, #e6c63c, #57542e); }
     100% { background: linear-gradient(to right, #4facfe, #f76505); }
 }
+
